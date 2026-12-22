@@ -38,3 +38,13 @@ def update_user(user_id: int):
     return {"message": f"User {user_id} updated"}
 
 
+@app.delete("/users/{user_id}")
+def delete_user(user_id: int):
+    return {"message": f"User {user_id} deleted"}
+
+
+# NOTES API
+class Note(BaseModel):
+    title: str
+    content: str
+
