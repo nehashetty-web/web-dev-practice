@@ -193,3 +193,14 @@ catch(error){
 finally{
 
 }
+
+
+let student={
+    name:"neha",
+    age:20
+    course: "CSE"
+
+}
+console.log(student.name);
+
+document.getElementById("title").innerText = "Welcome Neha";
