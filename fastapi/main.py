@@ -48,3 +48,23 @@ class Note(BaseModel):
     title: str
     content: str
 
+
+notes = []
+next_id = 1
+
+
+# CREATE NOTE
+@app.post("/notes")
+def create_note(note: Note):
+    global next_id
+
+    new_note = {
+        "id": next_id,
+        "title": note.title,
+        "content": note.content
+    }
+
+    notes.append(new_note)
+    next_id += 1
+
+    return new_note
